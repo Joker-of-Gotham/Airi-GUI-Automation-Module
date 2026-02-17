@@ -1,4 +1,4 @@
-# LocalVision Task Agent
+# LocalGUI Task Agent
 
 Windows 桌面任务自动化系统。通过 LLM 规划 + 程序化工具执行，完成文件操作、Office 文档生成、网页搜索与抓取、进程管理、键盘交互等任务。
 
