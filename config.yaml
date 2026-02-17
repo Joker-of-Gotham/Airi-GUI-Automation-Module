@@ -1,0 +1,10 @@
+# LocalVision Task Agent - Configuration
+# Docs: see README.md
+
+ollama:
+  base_url: "http://localhost:11434"
+  model: "qwen3:8b"          # planner LLM (thinking model, <think> stripped automatically)
+  timeout: 180                # max seconds per LLM call
+  keep_alive: "5m"            # keep model in VRAM after last call
+
+desktop_path: "C:/Users/explo/Desktop"
